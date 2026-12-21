@@ -168,11 +168,23 @@
           singleFig.classList.add("is-single-portrait");
           stack.appendChild(singleFig);
         } else if (featuredIndex < 0 && landscapePhotos.length === 0 && portraitPhotos.length > 1) {
-          const portGrid = document.createElement("div");
-          const portCols = portraitPhotos.length === 2 || portraitPhotos.length === 4 ? "cols-2" : "cols-3";
-          portGrid.className = `media-grid portrait-grid ${portCols}`;
-          portraitPhotos.forEach((m) => portGrid.appendChild(createMediaFigure(m, event.title, false)));
-          stack.appendChild(portGrid);
+          if (portraitPhotos.length === 5) {
+            const topRow = document.createElement("div");
+            topRow.className = "media-grid portrait-grid cols-2";
+            portraitPhotos.slice(0, 2).forEach((m) => topRow.appendChild(createMediaFigure(m, event.title, true)));
+            stack.appendChild(topRow);
+
+            const bottomRow = document.createElement("div");
+            bottomRow.className = "media-grid portrait-grid cols-3";
+            portraitPhotos.slice(2).forEach((m) => bottomRow.appendChild(createMediaFigure(m, event.title, false)));
+            stack.appendChild(bottomRow);
+          } else {
+            const portGrid = document.createElement("div");
+            const portCols = portraitPhotos.length === 2 || portraitPhotos.length === 4 ? "cols-2" : "cols-3";
+            portGrid.className = `media-grid portrait-grid ${portCols}`;
+            portraitPhotos.forEach((m) => portGrid.appendChild(createMediaFigure(m, event.title, false)));
+            stack.appendChild(portGrid);
+          }
         } else if (featuredIndex < 0 && photos.length === 2) {
           const pairGrid = document.createElement("div");
           pairGrid.className = "media-grid cols-2";

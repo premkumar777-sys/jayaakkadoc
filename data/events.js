@@ -525,6 +525,14 @@ window.EVENTS = [
       },
       {
         type: "image",
+        src: "public/media/14-loyola-college-literacy-day/05-group-celebration.jpg",
+        alt: "Smiling volunteers and children gathered indoors giving thumbs up and heart gestures",
+        caption: "Group moment with the children and student volunteers.",
+        aspect: "3/4",
+        position: "center 78%"
+      },
+      {
+        type: "image",
         src: "public/media/14-loyola-college-literacy-day/02-literacy-day-session.jpg",
         alt: "Student volunteers standing beside a chalkboard reading National Literacy Day in front of seated children",
         caption: "Opening the Literacy Day session with the children.",
@@ -543,6 +551,22 @@ window.EVENTS = [
         alt: "Green chalkboard illustrated with National Literacy Day chalk lettering, books, and pens",
         caption: "Chalkboard welcome for Literacy Day.",
         aspect: "3/4"
+      },
+      {
+        type: "video",
+        src: "public/media/14-loyola-college-literacy-day/clip-01.mp4",
+        alt: "Short vertical video clip 1 from Loyola College Literacy Day",
+        caption: "Literacy Day — Clip 1.",
+        aspect: "9/16",
+        duration: "0:14"
+      },
+      {
+        type: "video",
+        src: "public/media/14-loyola-college-literacy-day/clip-02.mp4",
+        alt: "Short vertical video clip 2 from Loyola College Literacy Day",
+        caption: "Literacy Day — Clip 2.",
+        aspect: "9/16",
+        duration: "0:07"
       }
     ]
   }
