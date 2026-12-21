@@ -75,6 +75,7 @@
       img.alt = item.alt || eventTitle;
       img.loading = isFeatured ? "eager" : "lazy";
       img.decoding = "async";
+      if (item.position) img.style.objectPosition = item.position;
       frame.appendChild(img);
     }
 
@@ -166,6 +167,12 @@
           const singleFig = createMediaFigure(photos[0], event.title, true);
           singleFig.classList.add("is-single-portrait");
           stack.appendChild(singleFig);
+        } else if (featuredIndex < 0 && landscapePhotos.length === 0 && portraitPhotos.length > 1) {
+          const portGrid = document.createElement("div");
+          const portCols = portraitPhotos.length === 2 || portraitPhotos.length === 4 ? "cols-2" : "cols-3";
+          portGrid.className = `media-grid portrait-grid ${portCols}`;
+          portraitPhotos.forEach((m) => portGrid.appendChild(createMediaFigure(m, event.title, false)));
+          stack.appendChild(portGrid);
         } else if (featuredIndex < 0 && photos.length === 2) {
           const pairGrid = document.createElement("div");
           pairGrid.className = "media-grid cols-2";

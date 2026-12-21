@@ -504,5 +504,46 @@ window.EVENTS = [
         aspect: "4/3"
       }
     ]
+  },
+  {
+    id: "loyola-college-literacy-day",
+    number: "14",
+    category: "Literacy Day",
+    date: "8 September 2026",
+    location: "Hyderabad",
+    title: "Loyola College — Literacy Day",
+    description:
+      "A Literacy Day gathering with Loyola College student volunteers and local children—bringing together chalkboard lessons, conversation, and learning pouches to celebrate the joy of reading and writing.",
+    media: [
+      {
+        type: "image",
+        src: "public/media/14-loyola-college-literacy-day/01-group-thumbs-up.jpg",
+        alt: "Loyola College volunteers and children giving thumbs up with their new learning pouches",
+        caption: "Volunteers and children celebrating together with learning pouches.",
+        aspect: "3/4",
+        position: "center 18%"
+      },
+      {
+        type: "image",
+        src: "public/media/14-loyola-college-literacy-day/02-literacy-day-session.jpg",
+        alt: "Student volunteers standing beside a chalkboard reading National Literacy Day in front of seated children",
+        caption: "Opening the Literacy Day session with the children.",
+        aspect: "3/4"
+      },
+      {
+        type: "image",
+        src: "public/media/14-loyola-college-literacy-day/03-sharing-stationery-pouches.jpg",
+        alt: "Volunteer handing out stationery pouches to children seated indoors",
+        caption: "Sharing stationery pouches and study essentials.",
+        aspect: "3/4"
+      },
+      {
+        type: "image",
+        src: "public/media/14-loyola-college-literacy-day/04-chalkboard-art.jpg",
+        alt: "Green chalkboard illustrated with National Literacy Day chalk lettering, books, and pens",
+        caption: "Chalkboard welcome for Literacy Day.",
+        aspect: "3/4"
+      }
+    ]
   }
 ];

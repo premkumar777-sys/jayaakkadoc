@@ -13,7 +13,7 @@ A clean, flat editorial website documenting community service, learning drives, 
 - `index.html` — semantic page shell & lightbox markup
 - `styles.css` — flat editorial design system
 - `app.js` — dynamic gallery layout & lightbox viewer
-- `data/events.js` — structured entries (`01`–`13`)
+- `data/events.js` — structured entries (`01`–`14`)
 - `public/media/` — curated photos and short video clips organized by entry
 
 ## Local Preview
