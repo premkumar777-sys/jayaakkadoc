@@ -215,7 +215,11 @@
 
           stack.appendChild(createMediaFigure(leadItem, event.title, true));
 
-          if (restItems.length > 0) {
+          if (restItems.length === 1 && isPortrait(restItems[0])) {
+            const singleRest = createMediaFigure(restItems[0], event.title, false);
+            singleRest.classList.add("is-single-portrait");
+            stack.appendChild(singleRest);
+          } else if (restItems.length > 0) {
             const grid = document.createElement("div");
             const colClass = restItems.length === 2 || restItems.length === 4 ? "cols-2" : "cols-3";
             grid.className = `media-grid ${colClass}`;

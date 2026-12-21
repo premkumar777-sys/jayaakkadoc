@@ -16,38 +16,26 @@ window.EVENTS = [
     id: "st-francis-daan-utsav",
     number: "01",
     category: "Daan Utsav",
+    date: "7 December 2024",
+    location: "Hyderabad",
     title: "St. Francis — Library Department Daan Utsav",
     description:
-      "Organized with the St. Francis Library Department as part of Daan Utsav (the Festival of Giving), volunteers came together to share notebooks, pens, and essential stationery with children in the community—offering simple tools that support everyday learning.",
+      "Organized with the St. Francis Library Department as part of Daan Utsav (the Festival of Giving), faculty and student volunteers shared clothing, gift bags, and everyday essentials with children in the community—celebrating warmth and generosity together.",
     media: [
       {
         type: "image",
-        src: "public/media/01-st-francis-daan-utsav/03-team-distribution.jpg",
-        alt: "Volunteers handing notebooks and stationery kits to a smiling boy",
-        caption: "Volunteers distributing notebooks and school stationery during the drive.",
+        src: "public/media/01-st-francis-daan-utsav/01-group-portrait.jpg",
+        alt: "Group portrait of St. Francis Library Department volunteers and children holding gift bags and folded clothing",
+        caption: "St. Francis volunteers and children gathered with their gifts after the drive.",
         featured: true,
-        aspect: "16/9"
+        aspect: "4/3"
       },
       {
         type: "image",
-        src: "public/media/01-st-francis-daan-utsav/02-sharing-stationery-sets.jpg",
-        alt: "Volunteer presenting stationery supplies to two young girls",
-        caption: "Sharing learning kits directly with the children.",
-        aspect: "16/9"
-      },
-      {
-        type: "image",
-        src: "public/media/01-st-francis-daan-utsav/01-children-with-notebooks.jpg",
-        alt: "Group of children holding notebooks and stationery supplies",
-        caption: "Children gathered with their notebooks and study essentials.",
-        aspect: "16/9"
-      },
-      {
-        type: "image",
-        src: "public/media/01-st-francis-daan-utsav/04-preparing-learning-kits.jpg",
-        alt: "Volunteers assembling pens, notebooks, and stationery from a box while children wait",
-        caption: "Preparing sets of notebooks, pens, and drawing supplies.",
-        aspect: "16/9"
+        src: "public/media/01-st-francis-daan-utsav/02-children-with-gifts.jpg",
+        alt: "Children and volunteers standing outdoors holding folded garments and gift bags",
+        caption: "Children holding folded clothing and gift bags shared during Daan Utsav.",
+        aspect: "9/16"
       }
     ]
   },
