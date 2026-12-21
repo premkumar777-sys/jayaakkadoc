@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Journal — Stories &amp; Moments of Giving</title>
+  <meta name="description" content="A curated visual record of community service, donations, arpanams, meditations, and shared moments of giving." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="site-title">Program Journal</a>
+      <span class="header-count" id="entry-count" aria-live="polite">01 Entry</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro" aria-label="Introduction">
+      <div class="container intro-inner">
+        <p class="eyebrow">Selected Works &amp; Gatherings</p>
+        <h1 class="intro-title">Quiet moments of service, learning, and giving.</h1>
+        <p class="intro-lead">
+          A curated visual record documenting community initiatives, arpanams, donations, meditations, and gifts—prepared for international readers.
+        </p>
+      </div>
+    </section>
+
+    <div class="container" id="events-container"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note" id="footer-title">Program Journal</p>
+      <button type="button" class="print-btn" id="print-btn">Print / Save PDF</button>
+    </div>
+  </footer>
+
+  <!-- Flat, distraction-free media lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Media viewer">
+    <div class="lightbox-top">
+      <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close viewer">
+        Close <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous item">&#8592;</button>
+      <div class="lightbox-media-wrap" id="lightbox-media-wrap"></div>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next item">&#8594;</button>
+    </div>
+
+    <div class="lightbox-bottom">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <p class="lightbox-event" id="lightbox-event"></p>
+    </div>
+  </div>
+
+  <script src="data/events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
